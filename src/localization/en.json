@@ -1,0 +1,67 @@
+{
+    "onboarding": {
+        "title1": "Track Your Health Easily",
+        "desc1": "Connect your FDA-approved medical device and instantly record accurate blood pressure, oxygen, heart rate and more anytime, anywhere.",
+        "title2": "Your Doctor Always Connected",
+        "desc2": "Your doctor sees your vitals live, reviews your trends, and guides your care remotely — keeping you safe and supported every day.",
+        "title3": "Smart Alerts & Insights",
+        "desc3": "Get instant alerts when your readings are unusual or when the device disconnects. Know what's happening and act quickly."
+    },
+    "auth": {
+        "signin": {
+            "heading": "Sign in to your account",
+            "description": "For personalized experience, login to your account",
+            "emailLabel": "Email Address",
+            "passwordLabel": "Password",
+            "forgotPassword": "Forgot Password?",
+            "signInButton": "Sign In",
+            "noAccount": "Don't Have An Account?",
+            "createAccount": "Create New Account"
+        },
+        "signup": {
+            "heading": "Create New Account",
+            "signIn": "Sign In",
+            "fullName": "Full Name",
+            "fullNamePlaceholder": "Enter your full name",
+            "gender": "Gender",
+            "genderPlaceholder": "Enter your gender",
+            "phone": "Phone Number",
+            "phonePlaceholder": "Enter your phone number",
+            "email": "Email Address",
+            "emailPlaceholder": "Enter your email address",
+            "country": "Country",
+            "countryPlaceholder": "Enter your country",
+            "password": "Password",
+            "passwordPlaceholder": "Enter your password",
+            "confirmPassword": "Confirm Password",
+            "confirmPasswordPlaceholder": "Confirm your password",
+            "accept": "I accept",
+            "terms": "terms",
+            "conditions": "conditions",
+            "createAccount": "Create Account",
+            "alreadyHave": "Already Have An Account?"
+        }
+    },
+    "verifyotp": {
+        "title": "Verify OTP",
+        "subtitle": "We have sent an OTP to",
+        "enterCode": "Enter Code",
+        "verifyBtn": "Verify",
+        "noCode": "Did not receive code?",
+        "resendIn": "Send again in {{time}} seconds",
+        "resendBtn": "Resend Code",
+        "successTitle": "Account Created",
+        "successDesc": "Your account has been created successfully"
+    },
+    "language": {
+        "choose": "Choose the ",
+        "language": "language",
+        "selectPreferred": "Select your preferred language below",
+        "selectHelp": "This helps us serve you better.",
+        "allLanguages": "All Languages",
+        "searchPlaceholder": "Search language...",
+        "continue": "Continue",
+        "english": "English",
+        "spanish": "Spanish"
+    }
+}

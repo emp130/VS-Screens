@@ -1,0 +1,56 @@
+{
+	"onboarding": {
+		"title1": "Realiza un seguimiento de tu salud fácilmente",
+		"desc1": "Conecta tu dispositivo médico aprobado por la FDA y registra al instante lecturas precisas de presión arterial, oxígeno, frecuencia cardíaca y más en cualquier momento y lugar.",
+		"title2": "Tu médico siempre conectado",
+		"desc2": "Tu médico ve tus signos vitales en tiempo real, revisa tus tendencias y guía tu atención de forma remota, manteniéndote seguro y acompañado cada día.",
+		"title3": "Alertas e ideas inteligentes",
+		"desc3": "Recibe alertas instantáneas cuando tus lecturas sean inusuales o cuando el dispositivo se desconecte. Sabe lo que está pasando y actúa rápidamente."
+	},
+	"auth": {
+		"signin": {
+			"heading": "Inicia sesión en tu cuenta",
+			"description": "Para una experiencia personalizada, inicia sesión en tu cuenta",
+			"emailLabel": "Dirección de correo",
+			"passwordLabel": "Contraseña",
+			"forgotPassword": "¿Olvidaste tu contraseña?",
+			"signInButton": "Iniciar sesión",
+			"noAccount": "¿No tienes una cuenta?",
+			"createAccount": "Crear nueva cuenta"
+		},
+		"signup": {
+			"heading": "Crear nueva cuenta",
+			"signIn": "Iniciar sesión",
+			"fullName": "Nombre completo",
+			"fullNamePlaceholder": "Ingresa tu nombre completo",
+			"gender": "Género",
+			"genderPlaceholder": "Ingresa tu género",
+			"phone": "Número de teléfono",
+			"phonePlaceholder": "Ingresa tu número de teléfono",
+			"email": "Correo electrónico",
+			"emailPlaceholder": "Ingresa tu correo electrónico",
+			"country": "País",
+			"countryPlaceholder": "Ingresa tu país",
+			"password": "Contraseña",
+			"passwordPlaceholder": "Ingresa tu contraseña",
+			"confirmPassword": "Confirmar contraseña",
+			"confirmPasswordPlaceholder": "Confirma tu contraseña",
+			"accept": "Acepto",
+			"terms": "términos",
+			"conditions": "condiciones",
+			"createAccount": "Crear cuenta",
+			"alreadyHave": "¿Ya tienes una cuenta?"
+		}
+	},
+	"language": {
+		"choose": "Elige el ",
+		"language": "idioma",
+		"selectPreferred": "Selecciona tu idioma preferido abajo",
+		"selectHelp": "Esto nos ayuda a atenderte mejor.",
+		"allLanguages": "Todos los idiomas",
+		"searchPlaceholder": "Buscar idioma...",
+		"continue": "Continuar",
+		"english": "Inglés",
+		"spanish": "Español"
+	}
+}
